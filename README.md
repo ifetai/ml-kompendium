@@ -114,7 +114,7 @@ ml-kompendium/
 
 Diese Notebooks sind Teil des **Machine Learning Kompendiums**. Die vollständige interaktive Version mit Visualisierungen findest du unter:
 
-🔗 [[Link zum Online-Buch einfügen]](https://books.young-hackers.com/reader.php?book=ml&k=1)
+🔗 [[Buch ML-Kompendium]](https://books.young-hackers.com/reader.php?book=ml&k=1)
 
 ## 🤝 Beitragen
 
